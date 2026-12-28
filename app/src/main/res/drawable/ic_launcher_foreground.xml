@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFB9E6FF"
+        android:pathData="M24,54a30,30 0,1 1,60 0a30,30 0,1 1,-60 0z" />
+    <group>
+        <clip-path android:pathData="M24,54a30,30 0,1 1,60 0a30,30 0,1 1,-60 0z" />
+        <!-- Real coastlines, seen from above Africa. -->
+        <path
+            android:fillColor="#FF6CC644"
+            android:pathData="M61.4,25L69.6,28L77.4,34.8L81.3,40.8L83.8,50L83.1,50.6L80.6,47.1L80.2,54.9L76.6,49.4L74.4,47.8L72.2,48.4L72.1,52.2L67.7,56L70.4,56.9L65.1,65.2L65.2,70.1L60.4,76.1L54.8,78.1L50.9,72L51.5,68.1L49.2,61.4L46.2,60L40.7,60.1L37.1,53.9L38.2,49.9L43.5,44.6L44,40.5L46.8,39.9L45.7,35.7L48.2,34.3L49.8,36.8L51,35.8L50.7,33.3L53.9,30.5L60.7,29.9zM47.6,25.1L49.8,25.1L51.6,27L46.3,30.3L47,31.8L45.5,30.2L41,31.4L40.6,29.3L35.1,35L30.3,35.9L36.6,29.3L44.6,25.3L46,26.9zM49.3,41.2L46.9,43.7L50.6,43.9L53.6,47L61.4,45.9L61.1,44.6L57.1,43.4L52.4,44.3L52.5,42.8zM24.5,49.2L26.5,57.7L30.5,62.9L30,71.7L26.5,66.7L24.4,60.1zM68.9,68.1L69.6,69.3L68,72.7L65.9,73.5L66.6,70.2z"
+            android:strokeColor="#FF6CC644"
+            android:strokeWidth="0.5" />
+    </group>
+    <path
+        android:pathData="M24,54a30,30 0,1 1,60 0a30,30 0,1 1,-60 0z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3" />
+    <path
+        android:fillColor="#FFFF5A5F"
+        android:pathData="M70,31c-5.5,0 -10,4.4 -10,9.9c0,7.2 10,17.1 10,17.1s10,-9.9 10,-17.1c0,-5.5 -4.5,-9.9 -10,-9.9z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M66.2,41a3.8,3.8 0,1 1,7.6 0a3.8,3.8 0,1 1,-7.6 0z" />
+</vector>

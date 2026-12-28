@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shown for a moment at launch, before Compose draws. Matches the ocean. -->
+    <color name="window_background">#FFC4E8FA</color>
+    <color name="icon_background">#FF1767DB</color>
+</resources>
